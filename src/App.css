@@ -1,0 +1,151 @@
+@tailwind components;
+@tailwind utilities;
+@layer{
+  .content{
+    @apply lg:mx-36 mx-20;
+    
+  }
+}
+#root {
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+--main-color:#0573f0;
+}
+body{
+  background-color: #0573f017;
+  /* font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal; */
+
+}
+/* //////////NavBarHomePage/////// */
+
+/* --bs-navbar-nav-link-padding-x: -0.5rem; 
+class for navbar in login*/
+
+.word-spacing{
+  gap: 50px;
+}
+.bord{
+  margin: 0px 10px;
+  padding: 0px 10px;
+  color: rgba(0, 0, 0, 0.137);
+}
+.search-container {
+  position: relative;
+  width: 90vw;
+}
+.bg-body-tertiary {
+  background-color: var(--main-color)!important;
+}
+.nav-link{
+color: #ffff;
+font-weight: 16px;
+}
+
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+  color: #ffff;
+}
+.nav-link:hover{
+  color: #ffff;
+  }
+  .dropdown-menu {
+    --bs-dropdown-min-width: 15rem;
+    --bs-dropdown-bg:var(--main-color);
+    --bs-dropdown-link-color: #ffffff;
+    border-radius:0px;
+    --bs-dropdown-link-hover-bg: var(--main-color);
+    --bs-dropdown-link-hover-color: #fffff;
+    --bs-dropdown-border-color: var(--main-color);
+  }
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: gray; 
+}
+.search{
+  position: relative;
+  border-radius: 0px;
+  width: 272px;
+  height: 42px;
+}
+.btn-cart{
+  border-radius: 0px;
+
+}
+/* ////////////////HeadPoster///////////////// */
+.shopnow{
+  width: 25%;
+  height: 57vh;
+  background-color: white;
+  position: absolute;
+  right: 200px;
+  top: 120px;
+  padding: 40px 20px;
+  line-height: 30px;
+  overflow: hidden;
+  
+}
+.posterhead{
+  background-image: url(https://websitedemos.net/electronic-store-04/wp-content/uploads/sites/1055/2022/03/electronic-store-hero-image.jpg);
+  background-position:center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 672px;
+  position: relative;
+}
+.shopnow h2{
+    font-size: 2.5rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.4em;
+    padding-bottom: 10px;
+}
+.shopnow Button{
+  text-decoration:none;
+  --bs-btn-padding-x: 0rem;
+  font-weight: bold;
+}
+.features{
+  position: absolute;
+  right: 190px;
+  max-width: 76%;
+bottom: -54px;
+background-color: white;
+}
+.blockquote-footer::before {
+  content: "";
+}
+.blockquote-footer{
+  max-width: 100%;
+  font-size: 1rem;
+  
+}
+.line{
+  border-left: 1px solid #D3D3D3;
+}
+
+
+
+.title{
+  font-size: 3rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.3em;
+}
+/* ///////////////Footer///////////////// */
+
+.content-footer{
+  color: var(--main-color);
+  padding: 0px;
+  padding-bottom: 5px;
+}
+.content-footer:hover{
+  color: var(--main-color);
+}
+.footer{
+  border-top: 1px solid #dce3e5;
+}
